@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Free online tools for images, PDFs, text, QR codes and everyday calculations.">
+  <meta name="theme-color" content="#101827">
+  <title>ToolNest — Free Everyday Online Tools</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="ToolNest home"><span class="brand-mark">✦</span> ToolNest</a>
+    <nav><a href="#tools">Explore tools</a><a href="#about">About</a></nav>
+    <a class="header-cta" href="#tools">Use free tools <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> SIMPLE TOOLS. LESS BUSYWORK.</div>
+        <h1>Your everyday tools,<br><em>all in one place.</em></h1>
+        <p>Compress images, manage PDFs, create QR codes and get quick answers — right in your browser.</p>
+        <a class="primary-btn" href="#tools">Explore free tools <span>↓</span></a>
+        <div class="hero-note"><span>✓</span> Free to use &nbsp; <span>✓</span> No account needed</div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="floating-card card-main"><div class="mini-icon purple">▧</div><b>Image Compressor</b><small>Make files smaller</small><div class="progress"><i></i></div><small class="done">Optimized · Ready</small></div>
+        <div class="floating-card card-small"><div class="mini-icon mint">▦</div><b>PDF tools</b><small>Organize documents</small></div>
+        <div class="floating-card card-tag">✦ &nbsp; 100% browser-based tools</div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><b>10</b><span>useful tools</span></div><div><b>04</b><span>tool categories</span></div><div><b>0</b><span>sign-up steps</span></div>
+    </section>
+
+    <section class="tools-section" id="tools">
+      <div class="section-heading">
+        <div><div class="eyebrow">THE TOOLBOX</div><h2>What do you need to do?</h2><p>Pick a tool and get it done in a few clicks.</p></div>
+        <label class="searchbox"><span>⌕</span><input id="toolSearch" type="search" placeholder="Search tools..." aria-label="Search tools"></label>
+      </div>
+      <div class="category-tabs" role="group" aria-label="Filter tools">
+        <button class="tab active" data-filter="all">All tools <span>10</span></button>
+        <button class="tab" data-filter="image">Image</button><button class="tab" data-filter="pdf">PDF</button><button class="tab" data-filter="daily">Daily</button><button class="tab" data-filter="text">Text</button>
+      </div>
+      <div class="tool-grid" id="toolGrid">
+        <button class="tool-card" data-tool="image-compress" data-category="image" data-name="image compressor"><span class="tool-icon lilac">▧</span><span class="tool-meta"><b>Image Compressor</b><small>Reduce image file size</small></span><span class="arrow">↗</span></button>
+        <button class="tool-card" data-tool="image-resize" data-category="image" data-name="image resizer"><span class="tool-icon peach">⤢</span><span class="tool-meta"><b>Image Resizer</b><small>Change image dimensions</small></span><span class="arrow">↗</span></button>
+        <button class="tool-card" data-tool="jpg-png" data-category="image" data-name="jpg to png png to jpg"><span class="tool-icon blue">▣</span><span class="tool-meta"><b>JPG ↔ PNG</b><small>Convert image formats</small></span><span class="arrow">↗</span></button>
+        <button class="tool-card" data-tool="pdf-merge" data-category="pdf" data-name="pdf merger merge pdf"><span class="tool-icon rose">▤</span><span class="tool-meta"><b>PDF Merger</b><small>Combine PDF files</small></span><span class="arrow">↗</span></button>
+        <button class="tool-card" data-tool="pdf-split" data-category="pdf" data-name="pdf splitter split pdf"><span class="tool-icon amber">⫶</span><span class="tool-meta"><b>PDF Splitter</b><small>Extract selected pages</small></span><span class="arrow">↗</span></button>
+        <button class="tool-card" data-tool="qr" data-category="daily" data-name="qr code generator"><span class="tool-icon mint">▦</span><span class="tool-meta"><b>QR Generator</b><small>Create a QR code</small></span><span class="arrow">↗</span></button>
+        <button class="tool-card" data-tool="word-count" data-category="text" data-name="word counter character count"><span class="tool-icon blue">¶</span><span class="tool-meta"><b>Word Counter</b><small>Count words and characters</small></span><span class="arrow">↗</span></button>
+        <button class="tool-card" data-tool="age" data-category="daily" data-name="age calculator date of birth"><span class="tool-icon peach">◷</span><span class="tool-meta"><b>Age Calculator</b><small>Calculate your exact age</small></span><span class="arrow">↗</span></button>
+        <button class="tool-card" data-tool="password" data-category="daily" data-name="password generator"><span class="tool-icon lilac">⌑</span><span class="tool-meta"><b>Password Generator</b><small>Create a strong password</small></span><span class="arrow">↗</span></button>
+        <button class="tool-card" data-tool="case" data-category="text" data-name="text case converter uppercase lowercase"><span class="tool-icon rose">Aa</span><span class="tool-meta"><b>Case Converter</b><small>Uppercase and lowercase</small></span><span class="arrow">↗</span></button>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>No tools found. Try another search.</p>
+    </section>
+
+    <section class="privacy-band">
+      <div class="privacy-icon">⌁</div><div><h3>Your files stay on your device</h3><p>Image and PDF tools process files locally in your browser. Files are not uploaded to a ToolNest server.</p></div><span class="privacy-check">✓ Local processing</span>
+    </section>
+
+    <section class="about-section" id="about">
+      <div><div class="eyebrow">WHY TOOLNEST?</div><h2>Less searching.<br><em>More doing.</em></h2></div>
+      <p>ToolNest brings simple, practical utilities together in one clean workspace. No account, no complicated setup — just open a tool and get started.</p>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">✦</span> ToolNest</a><span>Simple tools for everyday tasks.</span><span>© <span id="year"></span> ToolNest</span></footer>
+
+  <div class="modal-backdrop" id="modal" hidden>
+    <section class="tool-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head"><div><div class="eyebrow">TOOLNEST WORKSPACE</div><h2 id="modalTitle">Tool</h2></div><button class="close-btn" id="closeModal" aria-label="Close">×</button></div>
+      <div id="toolBody" class="tool-body"></div>
+      <div class="modal-foot"><span>✦ Free browser-based tool</span><span id="toolStatus" aria-live="polite"></span></div>
+    </section>
+  </div>
+</body>
+</html>
