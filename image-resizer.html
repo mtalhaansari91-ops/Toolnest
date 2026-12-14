@@ -1,0 +1,334 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Free Image Resizer Online - Resize Images | ToolNest</title>
+
+<meta name="description" content="Resize images online for free with ToolNest. Change image width and height, maintain aspect ratio and download resized images instantly.">
+
+<meta name="keywords" content="free image resizer, resize image online, image size changer, photo resizer">
+
+<link rel="canonical" href="https://mtalhaansari91-ops.github.io/Toolnest/image-resizer.html">
+
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f7f9fc;color:#172235}
+header{background:white;padding:18px 6%;border-bottom:1px solid #eee}
+header a{font-size:23px;font-weight:bold;color:#7558e8;text-decoration:none}
+main{max-width:850px;margin:40px auto;padding:20px}
+h1{text-align:center;font-size:32px}
+.intro{text-align:center;color:#68758a;line-height:1.7}
+.tool{background:white;padding:25px;border-radius:15px;margin-top:30px;box-shadow:0 5px 25px #00000008}
+.upload{display:block;padding:35px 15px;text-align:center;border:2px dashed #b9aaf5;border-radius:12px;background:#faf9ff;cursor:pointer}
+.upload strong{display:block;color:#7558e8;font-size:18px;margin-bottom:8px}
+.upload input{display:none}
+#preview{display:none;max-width:100%;max-height:280px;margin:20px auto;border-radius:10px}
+.dimensions{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin:22px 0}
+.field label{display:block;font-weight:bold;margin-bottom:8px}
+.field input{width:100%;padding:13px;border:1px solid #ddd;border-radius:8px;font-size:16px}
+.ratio{display:flex;align-items:center;gap:10px;margin:18px 0}
+.ratio input{accent-color:#7558e8;width:18px;height:18px}
+button,.download{border:0;background:#7558e8;color:white;padding:13px 20px;border-radius:9px;font-size:15px;cursor:pointer;text-decoration:none;display:inline-block}
+button:disabled{opacity:.5;cursor:not-allowed}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0}
+.stat{background:#f1efff;padding:17px;border-radius:10px;text-align:center}
+.stat b{display:block;font-size:21px;color:#7558e8;margin-bottom:6px}
+.stat span{font-size:13px;color:#596579}
+#result{display:none;text-align:center;margin-top:20px}
+#message{color:#68758a;margin:15px 0}
+h2{margin-top:35px;font-size:23px}
+p{line-height:1.8;color:#586579}
+footer{text-align:center;padding:25px;background:white;margin-top:40px}
+footer a{color:#7558e8;text-decoration:none}
+@media(max-width:550px){
+h1{font-size:27px}
+.tool{padding:17px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<a href="./">✦ ToolNest</a>
+</header>
+
+<main>
+
+<h1>Free Online Image Resizer</h1>
+
+<p class="intro">
+Resize your photos and images online for free.
+Change width and height in seconds without installing software.
+</p>
+
+<section class="tool">
+
+<label class="upload">
+<strong>Choose an Image</strong>
+<span>Tap here to upload JPG, PNG or WebP</span>
+<input type="file" id="imageInput" accept="image/jpeg,image/png,image/webp">
+</label>
+
+<img id="preview" alt="Selected image preview">
+
+<div class="dimensions">
+
+<div class="field">
+<label for="width">Width (px)</label>
+<input type="number" id="width" min="1" max="10000" placeholder="Width">
+</div>
+
+<div class="field">
+<label for="height">Height (px)</label>
+<input type="number" id="height" min="1" max="10000" placeholder="Height">
+</div>
+
+</div>
+
+<label class="ratio">
+<input type="checkbox" id="lockRatio" checked>
+Maintain aspect ratio
+</label>
+
+<button id="resizeBtn" disabled>Resize Image</button>
+
+<div id="message" aria-live="polite"></div>
+
+<div id="result">
+
+<div class="stats">
+<div class="stat">
+<b id="originalDimensions">0 × 0</b>
+<span>Original Dimensions</span>
+</div>
+
+<div class="stat">
+<b id="newDimensions">0 × 0</b>
+<span>Resized Dimensions</span>
+</div>
+</div>
+
+<a id="downloadBtn" class="download" download="toolnest-resized.jpg">
+Download Resized Image
+</a>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>What Is an Image Resizer?</h2>
+
+<p>
+An image resizer is an online tool that changes the
+width and height of an image. It helps you prepare
+photos for websites, social media and other projects.
+</p>
+
+<h2>How to Resize an Image</h2>
+
+<p>
+Upload your image, enter your desired width and height,
+choose whether to maintain the original aspect ratio
+and click Resize Image. Download your resized image
+when processing is complete.
+</p>
+
+<h2>Why Use ToolNest Image Resizer?</h2>
+
+<p>
+ToolNest provides a free and simple image resizing
+experience. No registration or software installation
+is required. Your images are processed directly
+in your browser.
+</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>Is this image resizer free?</h3>
+<p>Yes. You can resize images without paying or signing up.</p>
+
+<h3>Can I change width and height?</h3>
+<p>Yes. Enter your preferred dimensions in pixels.</p>
+
+<h3>What is aspect ratio?</h3>
+<p>Aspect ratio maintains the original image proportions when resizing.</p>
+
+<h3>Are my images uploaded?</h3>
+<p>No. Image resizing happens locally in your browser.</p>
+
+</section>
+
+</main>
+
+<footer>
+<a href="./">Home</a> |
+<a href="word-counter.html">Word Counter</a> |
+<a href="image-compressor.html">Image Compressor</a> |
+<a href="about.html">About Us</a> |
+<a href="contact.html">Contact Us</a>
+
+<p>© 2026 ToolNest. All rights reserved.</p>
+</footer>
+
+<script>
+const imageInput = document.getElementById("imageInput");
+const preview = document.getElementById("preview");
+const widthInput = document.getElementById("width");
+const heightInput = document.getElementById("height");
+const lockRatio = document.getElementById("lockRatio");
+const resizeBtn = document.getElementById("resizeBtn");
+const message = document.getElementById("message");
+const result = document.getElementById("result");
+const downloadBtn = document.getElementById("downloadBtn");
+
+let image = null;
+let originalWidth = 0;
+let originalHeight = 0;
+let originalType = "image/jpeg";
+let imageUrl = null;
+let outputUrl = null;
+
+imageInput.addEventListener("change",()=>{
+  const file = imageInput.files[0];
+  if(!file) return;
+
+  if(!["image/jpeg","image/png","image/webp"].includes(file.type)){
+    message.textContent = "Please select a JPG, PNG or WebP image.";
+    return;
+  }
+
+  if(file.size > 20*1024*1024){
+    message.textContent = "Please select an image smaller than 20 MB.";
+    return;
+  }
+
+  const url = URL.createObjectURL(file);
+  const img = new Image();
+
+  img.onload = ()=>{
+    if(imageUrl) URL.revokeObjectURL(imageUrl);
+    imageUrl = url;
+
+    image = img;
+    originalWidth = img.naturalWidth;
+    originalHeight = img.naturalHeight;
+    originalType = file.type;
+
+    widthInput.value = originalWidth;
+    heightInput.value = originalHeight;
+
+    preview.src = imageUrl;
+    preview.style.display = "block";
+
+    resizeBtn.disabled = false;
+    result.style.display = "none";
+    message.textContent = "Image uploaded successfully!";
+  };
+
+  img.onerror = ()=>{
+    URL.revokeObjectURL(url);
+    message.textContent = "Unable to load this image.";
+  };
+
+  img.src = url;
+});
+
+widthInput.addEventListener("input",()=>{
+  if(!image || !lockRatio.checked) return;
+
+  const w = Number(widthInput.value);
+  if(w > 0){
+    heightInput.value = Math.max(
+      1,Math.round(w*originalHeight/originalWidth)
+    );
+  }
+});
+
+heightInput.addEventListener("input",()=>{
+  if(!image || !lockRatio.checked) return;
+
+  const h = Number(heightInput.value);
+  if(h > 0){
+    widthInput.value = Math.max(
+      1,Math.round(h*originalWidth/originalHeight)
+    );
+  }
+});
+
+resizeBtn.addEventListener("click",()=>{
+  if(!image) return;
+
+  const w = Number(widthInput.value);
+  const h = Number(heightInput.value);
+
+  if(!Number.isInteger(w) || !Number.isInteger(h) ||
+     w < 1 || h < 1 || w > 10000 || h > 10000){
+    message.textContent = "Enter valid dimensions between 1 and 10000 pixels.";
+    return;
+  }
+
+  if(w*h > 40000000){
+    message.textContent = "Please choose smaller dimensions.";
+    return;
+  }
+
+  resizeBtn.disabled = true;
+  message.textContent = "Resizing image...";
+
+  const canvas = document.createElement("canvas");
+  canvas.width = w;
+  canvas.height = h;
+
+  const ctx = canvas.getContext("2d");
+
+  ctx.imageSmoothingEnabled = true;
+  ctx.imageSmoothingQuality = "high";
+  ctx.drawImage(image,0,0,w,h);
+
+  let outputType = originalType;
+  if(!["image/jpeg","image/png","image/webp"].includes(outputType)){
+    outputType = "image/jpeg";
+  }
+
+  const mime = outputType;
+
+  canvas.toBlob((blob)=>{
+    resizeBtn.disabled = false;
+
+    if(!blob){
+      message.textContent = "Resizing failed. Please try again.";
+      return;
+    }
+
+    if(outputUrl) URL.revokeObjectURL(outputUrl);
+    outputUrl = URL.createObjectURL(blob);
+
+    document.getElementById("originalDimensions").textContent =
+      originalWidth+" × "+originalHeight;
+
+    document.getElementById("newDimensions").textContent =
+      w+" × "+h;
+
+    downloadBtn.href = outputUrl;
+
+    const extension = mime === "image/png" ? "png" :
+      mime === "image/webp" ? "webp" : "jpg";
+
+    downloadBtn.download = "toolnest-resized."+extension;
+
+    result.style.display = "block";
+    message.textContent = "Image resized successfully!";
+
+  },mime,0.92);
+});
+
+</script>
+
+</body>
+</html>
