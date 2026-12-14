@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mtalhaansari91-ops.github.io/Toolnest/sitemap.xml
