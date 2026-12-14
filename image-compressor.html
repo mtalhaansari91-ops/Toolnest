@@ -1,0 +1,289 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Free Image Compressor Online - Reduce Image Size | ToolNest</title>
+
+<meta name="description" content="Compress images online for free with ToolNest. Reduce JPG, PNG and WebP image file sizes directly in your browser. No signup required.">
+
+<meta name="keywords" content="free image compressor, compress image online, reduce image size, JPG compressor, PNG compressor">
+
+<link rel="canonical" href="https://mtalhaansari91-ops.github.io/Toolnest/image-compressor.html">
+
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f7f9fc;color:#172235}
+header{background:white;padding:18px 6%;border-bottom:1px solid #eee}
+header a{font-size:23px;font-weight:bold;color:#7558e8;text-decoration:none}
+main{max-width:850px;margin:40px auto;padding:20px}
+h1{text-align:center;font-size:32px}
+.intro{text-align:center;color:#68758a;line-height:1.7}
+.tool{background:white;padding:25px;border-radius:15px;margin-top:30px;box-shadow:0 5px 25px #00000008}
+.upload{display:block;padding:35px 15px;text-align:center;border:2px dashed #b9aaf5;border-radius:12px;background:#faf9ff;cursor:pointer}
+.upload input{display:none}
+.upload strong{display:block;color:#7558e8;font-size:18px;margin-bottom:8px}
+#preview{display:none;max-width:100%;max-height:280px;margin:20px auto;border-radius:10px}
+.control{margin:20px 0}
+input[type=range]{width:100%;accent-color:#7558e8}
+button,.download{border:0;background:#7558e8;color:white;padding:13px 20px;border-radius:9px;font-size:15px;cursor:pointer;text-decoration:none;display:inline-block}
+button:disabled{opacity:.5;cursor:not-allowed}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:20px 0}
+.stat{background:#f1efff;padding:17px;border-radius:10px;text-align:center}
+.stat b{display:block;font-size:21px;color:#7558e8;margin-bottom:6px}
+.stat span{font-size:13px;color:#596579}
+#result{display:none;margin-top:20px;text-align:center}
+#message{color:#68758a;margin:15px 0}
+h2{margin-top:35px;font-size:23px}
+p{line-height:1.8;color:#586579}
+footer{text-align:center;padding:25px;background:white;margin-top:40px}
+footer a{color:#7558e8;text-decoration:none}
+@media(max-width:550px){h1{font-size:27px}.tool{padding:17px}}
+</style>
+</head>
+
+<body>
+
+<header>
+<a href="./">✦ ToolNest</a>
+</header>
+
+<main>
+
+<h1>Free Online Image Compressor</h1>
+
+<p class="intro">
+Reduce image file size without complicated software.
+Compress your images directly in your browser for free.
+</p>
+
+<section class="tool">
+
+<label class="upload">
+<strong>Choose an Image</strong>
+<span>Tap here to upload JPG, PNG or WebP</span>
+<input type="file" id="imageInput" accept="image/jpeg,image/png,image/webp">
+</label>
+
+<img id="preview" alt="Selected image preview">
+
+<div class="control">
+<label for="quality"><b>Image Quality: <span id="qualityValue">70%</span></b></label>
+<input type="range" id="quality" min="10" max="100" value="70">
+<p>Lower quality generally creates a smaller file.</p>
+</div>
+
+<button id="compressBtn" disabled>Compress Image</button>
+
+<div id="message" aria-live="polite"></div>
+
+<div id="result">
+
+<div class="stats">
+<div class="stat">
+<b id="originalSize">0 KB</b>
+<span>Original Size</span>
+</div>
+
+<div class="stat">
+<b id="compressedSize">0 KB</b>
+<span>Compressed Size</span>
+</div>
+
+<div class="stat">
+<b id="saved">0%</b>
+<span>Size Reduced</span>
+</div>
+
+<div class="stat">
+<b id="outputType">JPEG</b>
+<span>Output Format</span>
+</div>
+</div>
+
+<a id="downloadBtn" class="download" download="toolnest-compressed.jpg">
+Download Compressed Image
+</a>
+
+</div>
+</section>
+
+<section>
+<h2>What Is an Image Compressor?</h2>
+<p>
+An image compressor reduces the file size of an image.
+Smaller images can help save storage space and make
+websites load faster.
+</p>
+
+<h2>How to Compress an Image</h2>
+<p>
+Select an image from your device, adjust the quality
+slider and click Compress Image. Your compressed
+image will be ready to download.
+</p>
+
+<h2>Why Use ToolNest Image Compressor?</h2>
+<p>
+ToolNest provides a free image compression tool that
+works directly in your browser. No account or software
+installation is required.
+</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>Is this image compressor free?</h3>
+<p>Yes, you can use it for free without registration.</p>
+
+<h3>Which image formats are supported?</h3>
+<p>JPG, PNG and WebP images are supported as input.</p>
+
+<h3>Are my images uploaded to a server?</h3>
+<p>No. Image processing happens locally in your browser.</p>
+
+<h3>What is the output format?</h3>
+<p>The compressed image is downloaded in JPEG format.</p>
+</section>
+
+</main>
+
+<footer>
+<a href="./">Home</a> |
+<a href="word-counter.html">Word Counter</a> |
+<a href="about.html">About Us</a> |
+<a href="contact.html">Contact Us</a>
+<p>© 2026 ToolNest. All rights reserved.</p>
+</footer>
+
+<script>
+const imageInput = document.getElementById("imageInput");
+const preview = document.getElementById("preview");
+const quality = document.getElementById("quality");
+const qualityValue = document.getElementById("qualityValue");
+const compressBtn = document.getElementById("compressBtn");
+const message = document.getElementById("message");
+const result = document.getElementById("result");
+const downloadBtn = document.getElementById("downloadBtn");
+
+let selectedImage = null;
+let originalFileSize = 0;
+let currentUrl = null;
+
+function formatSize(bytes){
+  if(bytes < 1024) return bytes + " B";
+  if(bytes < 1048576) return (bytes/1024).toFixed(2) + " KB";
+  return (bytes/1048576).toFixed(2) + " MB";
+}
+
+quality.addEventListener("input",()=>{
+  qualityValue.textContent = quality.value + "%";
+});
+
+imageInput.addEventListener("change",()=>{
+  const file = imageInput.files[0];
+
+  if(!file) return;
+
+  if(!["image/jpeg","image/png","image/webp"].includes(file.type)){
+    message.textContent = "Please select a JPG, PNG or WebP image.";
+    return;
+  }
+
+  if(file.size > 20 * 1024 * 1024){
+    message.textContent = "Please select an image smaller than 20 MB.";
+    return;
+  }
+
+  if(currentUrl) URL.revokeObjectURL(currentUrl);
+
+  selectedImage = file;
+  originalFileSize = file.size;
+
+  currentUrl = URL.createObjectURL(file);
+  preview.src = currentUrl;
+  preview.style.display = "block";
+
+  compressBtn.disabled = false;
+  result.style.display = "none";
+  message.textContent = "Image selected: " + file.name;
+});
+
+compressBtn.addEventListener("click",()=>{
+  if(!selectedImage) return;
+
+  message.textContent = "Compressing image...";
+  compressBtn.disabled = true;
+
+  const img = new Image();
+
+  img.onload = ()=>{
+    try{
+      const canvas = document.createElement("canvas");
+      canvas.width = img.naturalWidth;
+      canvas.height = img.naturalHeight;
+
+      const ctx = canvas.getContext("2d");
+
+      ctx.fillStyle = "#ffffff";
+      ctx.fillRect(0,0,canvas.width,canvas.height);
+      ctx.drawImage(img,0,0);
+
+      const q = Number(quality.value)/100;
+
+      canvas.toBlob((blob)=>{
+        compressBtn.disabled = false;
+
+        if(!blob){
+          message.textContent = "Compression failed. Please try another image.";
+          return;
+        }
+
+        if(currentUrl) URL.revokeObjectURL(currentUrl);
+
+        currentUrl = URL.createObjectURL(blob);
+
+        const percent = Math.max(0,Math.round(
+          (1 - blob.size/originalFileSize)*100
+        ));
+
+        document.getElementById("originalSize").textContent =
+          formatSize(originalFileSize);
+
+        document.getElementById("compressedSize").textContent =
+          formatSize(blob.size);
+
+        document.getElementById("saved").textContent =
+          (blob.size <= originalFileSize ? percent : 0) + "%";
+
+        document.getElementById("outputType").textContent = "JPEG";
+
+        downloadBtn.href = currentUrl;
+        downloadBtn.download = "toolnest-compressed.jpg";
+
+        result.style.display = "block";
+
+        message.textContent = blob.size <= originalFileSize
+          ? "Image compressed successfully!"
+          : "Compressed file is larger than the original. Try lower quality.";
+
+      },"image/jpeg",q);
+
+    }catch(error){
+      compressBtn.disabled = false;
+      message.textContent = "Something went wrong. Please try again.";
+    }
+  };
+
+  img.onerror = ()=>{
+    compressBtn.disabled = false;
+    message.textContent = "Unable to read this image.";
+  };
+
+  img.src = URL.createObjectURL(selectedImage);
+});
+</script>
+
+</body>
+</html>
