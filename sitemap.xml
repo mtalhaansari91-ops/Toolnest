@@ -1,7 +1,18 @@
+
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://mtalhaansari91-ops.github.io/Toolnest/</loc>
-    <lastmod>2026-12-13</lastmod>
-  </url>
+
+  <url><loc>https://mtalhaansari91-ops.github.io/Toolnest/</loc></url>
+  <url><loc>https://mtalhaansari91-ops.github.io/Toolnest/word-counter.html</loc></url>
+  <url><loc>https://mtalhaansari91-ops.github.io/Toolnest/image-compressor.html</loc></url>
+  <url><loc>https://mtalhaansari91-ops.github.io/Toolnest/image-resizer.html</loc></url>
+  <url><loc>https://mtalhaansari91-ops.github.io/Toolnest/jpg-png-converter.html</loc></url>
+  <url><loc>https://mtalhaansari91-ops.github.io/Toolnest/pdf-merger.html</loc></url>
+  <url><loc>https://mtalhaansari91-ops.github.io/Toolnest/pdf-splitter.html</loc></url>
+  <url><loc>https://mtalhaansari91-ops.github.io/Toolnest/qr-generator.html</loc></url>
+  <url><loc>https://mtalhaansari91-ops.github.io/Toolnest/age-calculator.html</loc></url>
+  <url><loc>https://mtalhaansari91-ops.github.io/Toolnest/password-generator.html</loc></url>
+  <url><loc>https://mtalhaansari91-ops.github.io/Toolnest/case-converter.html</loc></url>
+
 </urlset>
